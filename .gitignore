@@ -2,4 +2,7 @@
 bin/
 .vscode/
 .idea/
+.project
+.classpath
+.settings/
 
